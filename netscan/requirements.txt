@@ -1,0 +1,5 @@
+# Povinné závislosti
+rich>=13.7.0          # barevný výstup, tabulky, progress bar
+
+# Volitelné - jen pro bonusový SYN scan (--syn), vyžaduje root:
+#   pip install scapy>=2.5.0
